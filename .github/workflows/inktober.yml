@@ -2,7 +2,7 @@ name: inktober prompt bot
 
 on:
   schedule:
-    - cron: "11 4 * * *"
+    - cron: "23 1 * * *"
   workflow_dispatch:
 
 jobs:
